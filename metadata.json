@@ -1,0 +1,5 @@
+{
+  "name": "Dify 流程引擎",
+  "description": "基于 LogicFlow 构建的强大工作流编排引擎，具有自定义节点和详细的属性编辑器。",
+  "requestFramePermissions": []
+}
